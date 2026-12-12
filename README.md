@@ -15,6 +15,6 @@
 
 ## 预览
 
-![Sichuan 12.5m DEM Render](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png)
-![Streaming BigTIFF ROI Crop](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png)
 ![Terray Desktop Workbench](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png)
+![Streaming BigTIFF ROI Crop](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png)
+![Sichuan 12.5m DEM Render](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png)
