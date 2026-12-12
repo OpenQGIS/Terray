@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222329" />
+      <stop offset="100%" stop-color="#141418" />
+    </linearGradient>
+    <linearGradient id="peakLit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f7f9" />
+      <stop offset="55%" stop-color="#7c9683" />
+      <stop offset="100%" stop-color="#2c4a3d" />
+    </linearGradient>
+    <linearGradient id="peakShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e6358" />
+      <stop offset="100%" stop-color="#1e2a26" />
+    </linearGradient>
+    <linearGradient id="baseLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#2f323b" />
+      <stop offset="100%" stop-color="#23252c" />
+    </linearGradient>
+    <linearGradient id="baseRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1c1e24" />
+      <stop offset="100%" stop-color="#15161b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded App Tile -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bg)" stroke="#353640" stroke-width="6" />
+
+  <!-- Sun Accent -->
+  <circle cx="372" cy="132" r="28" fill="#e5a93c" opacity="0.95" />
+
+  <!-- Isometric Base Skirt -->
+  <polygon points="88,316 256,396 256,428 88,348" fill="url(#baseLeft)" />
+  <polygon points="424,316 256,396 256,428 424,348" fill="url(#baseRight)" />
+
+  <!-- Terrain Relief Massif -->
+  <polygon points="88,316 176,204 232,248 292,152 424,316 256,396" fill="url(#peakLit)" />
+  <!-- Shadow Ridge Facets -->
+  <polygon points="292,152 332,262 424,316 256,396 232,248" fill="url(#peakShadow)" opacity="0.72" />
+  <polygon points="176,204 202,284 256,396 88,316" fill="#243a31" opacity="0.45" />
+
+  <!-- Crisp Ridge Highlight -->
+  <polyline
+    points="88,316 176,204 232,248 292,152 424,316"
+    fill="none"
+    stroke="#ffffff"
+    stroke-opacity="0.32"
+    stroke-width="3"
+    stroke-linejoin="round"
+  />
+</svg>
