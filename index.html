@@ -38,7 +38,7 @@
       </p>
 
       <ul class="spec-list">
-        <li data-i18n="spec1"><strong>极致轻量，零配置秒开</strong>：macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。</li>
+        <li data-i18n="spec1"><strong>极致轻量，零配置秒开</strong>：Windows 绿色包仅 <code>4.1MB</code>、macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。</li>
         <li data-i18n="spec2"><strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。</li>
         <li data-i18n="spec3"><strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。</li>
         <li data-i18n="spec4"><strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。</li>
@@ -47,13 +47,13 @@
       </ul>
 
       <div class="download-box">
-        <a id="dl-mac" class="dl-btn primary" href="https://github.com/OpenQGIS/Terray/releases/latest" target="_blank" rel="noopener">
+        <a id="dl-mac" class="dl-btn primary" href="https://github.com/OpenQGIS/Terray/releases/latest/download/Terray_0.1.0_macos_arm64.dmg" target="_blank" rel="noopener">
           <span>macOS (Apple Silicon)</span>
-          <span class="dl-meta">arm64</span>
+          <span class="dl-meta">arm64 · 4.8MB</span>
         </a>
-        <a id="dl-win" class="dl-btn" href="https://github.com/OpenQGIS/Terray/releases/latest" target="_blank" rel="noopener">
+        <a id="dl-win" class="dl-btn" href="https://github.com/OpenQGIS/Terray/releases/latest/download/Terray_0.1.0_windows_x64.zip" target="_blank" rel="noopener">
           <span>Windows (64-bit)</span>
-          <span class="dl-meta">x64</span>
+          <span class="dl-meta">x64 · 4.1MB</span>
         </a>
         <a id="dl-all" class="dl-btn" href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener">
           <span data-i18n="allReleases">全部版本</span>
@@ -99,6 +99,8 @@
     // =========================================================================
     const CONFIG = {
       githubRepo: "OpenQGIS/Terray",
+      macAsset: "Terray_0.1.0_macos_arm64.dmg",
+      winAsset: "Terray_0.1.0_windows_x64.zip",
       // 渲染预览图列表
       gallery: [
         {
@@ -134,7 +136,7 @@
         navGallery: "预览",
         navShortcuts: "操作",
         tagline: "原生全平台 3D 高度场路径追踪渲染器 — 专为 GIS 地形与高程数据打造。",
-        spec1: "<strong>极致轻量，零配置秒开</strong>：macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。",
+        spec1: "<strong>极致轻量，零配置秒开</strong>：Windows 绿色包仅 <code>4.1MB</code>、macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。",
         spec2: "<strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。",
         spec3: "<strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。",
         spec4: "<strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。",
@@ -158,7 +160,7 @@
         navGallery: "Gallery",
         navShortcuts: "Controls",
         tagline: "A native cross-platform interactive path tracing renderer for GIS height maps & DEMs.",
-        spec1: "<strong>Ultra-Light & Zero Setup</strong>: Only <code>4.8MB</code> macOS installer — no Python or GDAL needed, runs 100% offline.",
+        spec1: "<strong>Ultra-Light & Zero Setup</strong>: Only <code>4.1MB</code> on Windows (portable) and <code>4.8MB</code> on macOS — no Python or GDAL needed, runs 100% offline.",
         spec2: "<strong>Fast Pre-Crop on 4.85GB DEMs</strong>: Built-in 2D hillshade pre-cropping with no external GIS clipping needed and zero memory blowup.",
         spec3: "<strong>4 Surface Modes, Zero Wall Stretching</strong>: Switch between <code>Voxel / Polygon / Bilinear / Bicubic</code> in real time with clean irregular NoData cutout.",
         spec4: "<strong>Nonlinear Elevation Curve & Terracing</strong>: Shape elevation curves in real time to flatten lowlands or accentuate ridges (plus stepped contour terraces) with instant GPU response.",
@@ -188,8 +190,8 @@
       document.getElementById("ft-github").href = base;
       document.getElementById("ft-issues").href = `${base}/issues`;
       document.getElementById("ft-releases").href = `${base}/releases`;
-      document.getElementById("dl-mac").href = `${base}/releases/latest`;
-      document.getElementById("dl-win").href = `${base}/releases/latest`;
+      document.getElementById("dl-mac").href = `${base}/releases/latest/download/${CONFIG.macAsset}`;
+      document.getElementById("dl-win").href = `${base}/releases/latest/download/${CONFIG.winAsset}`;
       document.getElementById("dl-all").href = `${base}/releases`;
     }
 
