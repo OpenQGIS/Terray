@@ -18,7 +18,7 @@
       <nav class="nav">
         <a href="#download" data-i18n="navDownload">下载</a>
         <a href="#gallery" data-i18n="navGallery">预览</a>
-        <a href="#shortcuts" class="hide-sm" data-i18n="navShortcuts">快捷键</a>
+        <a href="#shortcuts" class="hide-sm" data-i18n="navShortcuts">操作</a>
         <a id="nav-github" href="https://github.com/OpenQGIS/Terray" target="_blank" rel="noopener">GitHub</a>
         <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
       </nav>
@@ -131,7 +131,7 @@
       zh: {
         navDownload: "下载",
         navGallery: "预览",
-        navShortcuts: "快捷键",
+        navShortcuts: "操作",
         tagline: "原生全平台 3D 高度场路径追踪渲染器 — 专为 GIS 地形与高程数据打造。",
         spec1: "原生 GPU 路径追踪引擎（<code>Metal</code> / <code>DX12</code> / <code>Vulkan</code>，基于 <code>wgpu</code>），单文件体量约 18 MB，纯离线运行。",
         spec2: "流式读取超大 GeoTIFF / BigTIFF（实测 4.85 GB 省级 12.5m DEM 毫秒级概览与 2D 框选裁剪），同时支持 PNG / JPG 高程图。",
@@ -141,22 +141,20 @@
         allReleases: "全部版本",
         dlNote: "免费版纯离线运行；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。",
         secGallery: "渲染预览 / Gallery",
-        secShortcuts: "快捷键 / Shortcuts",
+        secShortcuts: "基础操作 / Controls",
         ftIssues: "问题反馈",
         prev: "Prev",
         next: "Next",
         shortcuts: [
           ["左键拖拽", "旋转视角（轨道环绕）"],
           ["右键 / 中键 / Shift+拖拽", "平移地形视口"],
-          ["滚轮滚动", "缩放视距（0.02× ~ 6.0×）"],
-          ["Cmd/Ctrl + Z / Shift+Z", "撤销 / 重做（30 步）"],
-          ["Esc", "关闭当前弹窗或菜单"]
+          ["滚轮滚动", "缩放视距（0.02× ~ 6.0×）"]
         ]
       },
       en: {
         navDownload: "Download",
         navGallery: "Gallery",
-        navShortcuts: "Shortcuts",
+        navShortcuts: "Controls",
         tagline: "A native cross-platform interactive path tracing renderer for GIS height maps & DEMs.",
         spec1: "Native GPU path tracer (<code>Metal</code> / <code>DX12</code> / <code>Vulkan</code> via <code>wgpu</code>) in a ~18 MB standalone offline binary.",
         spec2: "Streaming GeoTIFF / BigTIFF loader (verified on 4.85 GB 12.5m DEMs with instant 2D ROI pre-crop) plus PNG / JPG heightmaps.",
@@ -166,16 +164,14 @@
         allReleases: "All Releases",
         dlNote: "Free edition runs 100% offline. Requires a Metal (macOS 12+) or DX12 / Vulkan capable GPU.",
         secGallery: "Gallery",
-        secShortcuts: "Shortcuts",
+        secShortcuts: "Controls",
         ftIssues: "Issues",
         prev: "Prev",
         next: "Next",
         shortcuts: [
           ["Left Drag", "Orbit camera around terrain"],
           ["Right / Middle / Shift + Drag", "Pan terrain viewport"],
-          ["Mouse Wheel", "Zoom in / out (0.02× – 6.0×)"],
-          ["Cmd/Ctrl + Z / Shift+Z", "Undo / Redo (30 steps)"],
-          ["Esc", "Close open modal / menu"]
+          ["Mouse Wheel", "Zoom in / out (0.02× – 6.0×)"]
         ]
       }
     };
