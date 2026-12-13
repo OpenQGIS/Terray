@@ -30,7 +30,7 @@
     <section id="download">
       <div class="hero-title-row">
         <h1>Terray</h1>
-        <span class="version-tag">v0.1.0-beta</span>
+        <span class="version-tag">v0.2.0-beta</span>
         <span class="platform-tag">macOS · Windows</span>
       </div>
       <p class="tagline" data-i18n="tagline">
@@ -42,8 +42,8 @@
         <li data-i18n="spec2"><strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。</li>
         <li data-i18n="spec3"><strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。</li>
         <li data-i18n="spec4"><strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。</li>
-        <li data-i18n="spec5"><strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩与物理光圈景深（DoF），一键出“微缩沙盘”大片。</li>
-        <li data-i18n="spec6"><strong>GIS 双向坐标闭环 + 3D 模型导出</strong>：输入/输出全支持 <code>GeoTIFF / PNG / JPG</code>，轴测顶视图自带地理坐标（GeoTIFF 标签 / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持一键导出 <code>OBJ / PLY</code> 3D 模型。</li>
+        <li data-i18n="spec5"><strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩、物理光圈景深（DoF）与构图布局框，一键出“微缩沙盘”大片。</li>
+        <li data-i18n="spec6"><strong>纯正射 GIS 导出 + 3D 模型闭环</strong>：双栏实时预览导出，支持 <code>常规视图 / 纯正射 GIS / 3D 模型</code>；支持 <code>GeoTIFF / PNG / JPG</code>、NoData 透明通道与完整坐标系（EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持 <code>OBJ / PLY</code> 导出。</li>
       </ul>
 
       <div class="download-box">
@@ -101,8 +101,32 @@
       githubRepo: "OpenQGIS/Terray",
       macAsset: "Terray_0.1.0_macos_arm64.dmg",
       winAsset: "Terray_0.1.0_windows_x64.zip",
-      // 渲染预览图列表
+      // 渲染预览图列表（v0.2.0-beta 新特性在前，后接 v0.1.0-beta 经典视图）
       gallery: [
+        {
+          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png",
+          titleZh: "v0.2 双栏导出：纯正射 GIS 与 NoData 透明通道",
+          titleEn: "v0.2 Dual-Pane Export: True Ortho GIS & Alpha NoData",
+          descZh: "纯正射 GIS 导出：支持 GeoTIFF / PNG / JPEG、NoData 透明背景与 EPSG 坐标系写入",
+          descEn: "True Ortho GIS export with GeoTIFF / PNG / JPEG, transparent NoData alpha & embedded EPSG CRS",
+          palette: ["#182026", "#2c4a3d", "#7c9683", "#e5a93c"]
+        },
+        {
+          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-21-29.png",
+          titleZh: "QGIS 实测叠加：严丝合缝的地理坐标闭环",
+          titleEn: "Seamless GIS Overlay Back in QGIS",
+          descZh: "导出的纯正射 GeoTIFF 直接拖入 QGIS 与底图精准对齐",
+          descEn: "Exported True Ortho GeoTIFF aligns seamlessly with basemaps in QGIS",
+          palette: ["#151d26", "#264653", "#4a7c8c", "#d8c3a5"]
+        },
+        {
+          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png",
+          titleZh: "v0.2 工作台：俯视正射、布局框与运行日志",
+          titleEn: "v0.2 Workbench: Top-Down Ortho, Layout Frame & Log Popover",
+          descZh: "四川 12.5m DEM 纯正射顶视图，新增布局框与运行日志面板",
+          descEn: "Top-down ortho view of Sichuan 12.5m DEM with layout frame & runtime log popover",
+          palette: ["#1b1c20", "#3d405b", "#81b29a", "#f2cc8f"]
+        },
         {
           src: "./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png",
           titleZh: "Terray 桌面工作台与实时光影控制",
@@ -140,8 +164,8 @@
         spec2: "<strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。",
         spec3: "<strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。",
         spec4: "<strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。",
-        spec5: "<strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩与物理光圈景深（DoF），一键出“微缩沙盘”大片。",
-        spec6: "<strong>GIS 双向坐标闭环 + 3D 模型导出</strong>：输入/输出全支持 <code>GeoTIFF / PNG / JPG</code>，轴测顶视图自带地理坐标（GeoTIFF 标签 / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持一键导出 <code>OBJ / PLY</code> 3D 模型。",
+        spec5: "<strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩、物理光圈景深（DoF）与构图布局框，一键出“微缩沙盘”大片。",
+        spec6: "<strong>纯正射 GIS 导出 + 3D 模型闭环</strong>：双栏实时预览导出，支持 <code>常规视图 / 纯正射 GIS / 3D 模型</code>；支持 <code>GeoTIFF / PNG / JPG</code>、NoData 透明通道与完整坐标系（EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持 <code>OBJ / PLY</code> 导出。",
         allReleases: "全部版本",
         dlNote: "免费版纯离线运行；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。",
         secGallery: "渲染预览 / Gallery",
@@ -164,8 +188,8 @@
         spec2: "<strong>Fast Pre-Crop on 4.85GB DEMs</strong>: Built-in 2D hillshade pre-cropping with no external GIS clipping needed and zero memory blowup.",
         spec3: "<strong>4 Surface Modes, Zero Wall Stretching</strong>: Switch between <code>Voxel / Polygon / Bilinear / Bicubic</code> in real time with clean irregular NoData cutout.",
         spec4: "<strong>Nonlinear Elevation Curve & Terracing</strong>: Shape elevation curves in real time to flatten lowlands or accentuate ridges (plus stepped contour terraces) with instant GPU response.",
-        spec5: "<strong>Texture Overlay & Cinema Lens</strong>: Supports top-surface orthophoto overlay with telephoto compression and physical Depth of Field (DoF) for miniature diorama renders.",
-        spec6: "<strong>GIS Georeferencing + 3D Mesh Export</strong>: Full <code>GeoTIFF / PNG / JPG</code> I/O with georeferenced top-down export (GeoTIFF tags / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>) ready for QGIS / ArcGIS, plus one-click <code>OBJ / PLY</code> export.",
+        spec5: "<strong>Texture Overlay & Cinema Lens</strong>: Top-surface orthophoto overlay, telephoto compression, physical Depth of Field (DoF) & framing layout guides for miniature diorama renders.",
+        spec6: "<strong>True Ortho GIS + 3D Mesh Export</strong>: Dual-pane export modal for <code>Standard / True Ortho GIS / 3D Mesh</code>; supports <code>GeoTIFF / PNG / JPG</code> with transparent NoData alpha & full CRS (EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>) ready for QGIS / ArcGIS, plus <code>OBJ / PLY</code> export.",
         allReleases: "All Releases",
         dlNote: "Free edition runs 100% offline. Requires a Metal (macOS 12+) or DX12 / Vulkan capable GPU.",
         secGallery: "Gallery",
