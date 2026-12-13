@@ -14,71 +14,171 @@
       <a class="brand" href="#top">
         <img src="./assets/terray.svg" alt="Terray" />
         <span>Terray</span>
+        <span class="brand-ver">v0.2.0-beta</span>
       </a>
       <nav class="nav">
-        <a href="#download" data-i18n="navDownload">下载</a>
-        <a href="#gallery" data-i18n="navGallery">预览</a>
-        <a href="#shortcuts" class="hide-sm" data-i18n="navShortcuts">操作</a>
+        <a href="#features" data-i18n="navFeatures">核心特性</a>
+        <a href="#controls" class="hide-sm" data-i18n="navControls">基础操作</a>
+        <a id="nav-releases" href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener" data-i18n="navDownload">下载</a>
         <a id="nav-github" href="https://github.com/OpenQGIS/Terray" target="_blank" rel="noopener">GitHub</a>
         <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">EN</button>
       </nav>
     </div>
   </header>
 
-  <main id="top" class="wrap">
-    <!-- Hero & Core Specs -->
-    <section id="download">
-      <div class="hero-title-row">
-        <h1>Terray</h1>
-        <span class="version-tag">v0.2.0-beta</span>
-        <span class="platform-tag">macOS · Windows</span>
-      </div>
-      <p class="tagline" data-i18n="tagline">
-        原生全平台 3D 高度场路径追踪渲染器 — 专为 GIS 地形与高程数据打造。
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero wrap">
+      <div class="hero-badge" data-i18n="heroBadge">v0.2.0-beta 公测 · 支持纯正射 GIS 导出与透明通道</div>
+      <h1 data-i18n="heroTitle">原生 GPU 3D 地形路径追踪渲染器</h1>
+      <p class="hero-sub" data-i18n="heroSub">
+        专为 GIS 高程数据（DEM）打造。仅 4.8MB 独立包，无需 Python / GDAL 环境，纯离线双击秒开，一键输出电影级立体地形与带坐标纯正射图。
       </p>
 
-      <ul class="spec-list">
-        <li data-i18n="spec1"><strong>极致轻量，零配置秒开</strong>：Windows 绿色包仅 <code>4.1MB</code>、macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。</li>
-        <li data-i18n="spec2"><strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。</li>
-        <li data-i18n="spec3"><strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。</li>
-        <li data-i18n="spec4"><strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。</li>
-        <li data-i18n="spec5"><strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩、物理光圈景深（DoF）与构图布局框，一键出“微缩沙盘”大片。</li>
-        <li data-i18n="spec6"><strong>纯正射 GIS 导出 + 3D 模型闭环</strong>：双栏实时预览导出，支持 <code>常规视图 / 纯正射 GIS / 3D 模型</code>；支持 <code>GeoTIFF / PNG / JPG</code>、NoData 透明通道与完整坐标系（EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持 <code>OBJ / PLY</code> 导出。</li>
-      </ul>
-
-      <div class="download-box">
-        <a id="dl-mac" class="dl-btn primary" href="https://github.com/OpenQGIS/Terray/releases/latest/download/Terray_0.1.0_macos_arm64.dmg" target="_blank" rel="noopener">
+      <div class="cta-row">
+        <a id="dl-mac" class="btn primary" href="https://github.com/OpenQGIS/Terray/releases/latest" target="_blank" rel="noopener">
           <span>macOS (Apple Silicon)</span>
-          <span class="dl-meta">arm64 · 4.8MB</span>
+          <span class="btn-meta">4.8 MB · .dmg</span>
         </a>
-        <a id="dl-win" class="dl-btn" href="https://github.com/OpenQGIS/Terray/releases/latest/download/Terray_0.1.0_windows_x64.zip" target="_blank" rel="noopener">
+        <a id="dl-win" class="btn" href="https://github.com/OpenQGIS/Terray/releases/latest" target="_blank" rel="noopener">
           <span>Windows (64-bit)</span>
-          <span class="dl-meta">x64 · 4.1MB</span>
+          <span class="btn-meta">x64</span>
         </a>
-        <a id="dl-all" class="dl-btn" href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener">
+        <a id="dl-all" class="btn" href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener">
           <span data-i18n="allReleases">全部版本</span>
-          <span class="dl-meta">Releases</span>
+          <span class="btn-meta">Releases</span>
         </a>
       </div>
-      <p class="dl-note" data-i18n="dlNote">
-        免费版纯离线运行；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。
-      </p>
-    </section>
 
-    <!-- Gallery (Aerialod 0 1 2 Prev Next style) -->
-    <section id="gallery">
-      <h2 data-i18n="secGallery">Gallery</h2>
-      <div class="gallery-stage" id="gallery-stage"></div>
-      <div class="gallery-controls">
-        <div class="gallery-pager" id="gallery-pager"></div>
-        <div class="gallery-desc" id="gallery-desc"></div>
+      <div class="hero-pills">
+        <span data-i18n="pill1">纯离线运行 · 零依赖</span>
+        <span data-i18n="pill2">Metal / DX12 / Vulkan</span>
+        <span data-i18n="pill3">GeoTIFF / PNG / JPG</span>
+        <span data-i18n="pill4">OBJ / PLY 3D 导出</span>
+      </div>
+
+      <div class="hero-shot" data-zoom="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png">
+        <img src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png" alt="Terray 3D Path-Traced Terrain Workbench" />
       </div>
     </section>
 
-    <!-- Shortcuts -->
-    <section id="shortcuts">
-      <h2 data-i18n="secShortcuts">Shortcuts</h2>
-      <div class="shortcut-grid" id="shortcut-grid"></div>
+    <!-- Features (1-to-1 Text + Matching Screenshot) -->
+    <section id="features" class="section wrap">
+      <div class="section-head">
+        <div class="section-eyebrow">Features</div>
+        <h2 data-i18n="featHeading">所见即所得，每一项能力都为 GIS 制图而生</h2>
+        <p data-i18n="featSub">点击任意截图可放大查看细节</p>
+      </div>
+
+      <div class="feature-stack">
+        <!-- 1. True Ortho GIS Export (v0.2) -->
+        <article class="feature-card">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="f1Tag">v0.2 新增 · 双栏导出</span>
+            <h3 data-i18n="f1Title">纯正射 GIS 导出与 NoData 透明通道</h3>
+            <p data-i18n="f1Desc">
+              全新双栏实时预览导出窗，集成常规视图、纯正射 GIS 与 3D 模型三大模式，不破坏主视口视角即可输出高精成图。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="f1p1">支持 <code>GeoTIFF / PNG / JPEG</code>，按 DEM 原始比例无畸变输出</li>
+              <li data-i18n="f1p2">一键开启 <strong>NoData 透明背景</strong>，自定义采样画质（SPP）</li>
+              <li data-i18n="f1p3">同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png">
+              <img src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png" alt="Terray v0.2 True Ortho GIS Export Modal" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Seamless QGIS Round-Trip (v0.2) -->
+        <article class="feature-card reverse">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="f2Tag">GIS 坐标闭环</span>
+            <h3 data-i18n="f2Title">自带地理坐标系，无缝回拖 QGIS / ArcGIS</h3>
+            <p data-i18n="f2Desc">
+              输入输出全面打通地理参考，导出的纯正射地形渲染图可直接作为高质量山体阴影底图叠回 GIS 工程。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="f2p1">自动写入 <code>GeoTIFF</code> 地理标签（含 EPSG）或 <code>.pgw / .jpw + .prj</code></li>
+              <li data-i18n="f2p2">与现有矢量边界、水系、路网及地形底图严丝合缝，零偏移</li>
+              <li data-i18n="f2p3">透明 NoData 区域自动镂空，叠加多层地图干净利落</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-21-29.png">
+              <img src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-21-29.png" alt="Terray True Ortho GeoTIFF overlaid in QGIS" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. 4.85GB BigTIFF ROI Pre-Crop -->
+        <article class="feature-card">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="f3Tag">超大 DEM 流式加载</span>
+            <h3 data-i18n="f3Title">4.85GB 省级 DEM 极速预裁剪，不爆内存</h3>
+            <p data-i18n="f3Desc">
+              无需提前打开 GIS 软件做裁切。直接拖入超大省级 BigTIFF / GeoTIFF，毫秒级生成 2D 山体阴影概览，框选即加载。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="f3p1">内置 2D 山体阴影预裁剪窗，支持鼠标拉框与滚轮缩放</li>
+              <li data-i18n="f3p2">局部原生高精度与全幅抽稀自由切换，显存与内存占用可控</li>
+              <li data-i18n="f3p3">不规则省界 / 流域 NoData 边界自动识别并干净镂空</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png">
+              <img src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png" alt="Streaming BigTIFF 2D ROI Pre-Crop Modal" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Workbench: 4 Modes, Elevation Curve, Texture, DoF & Layout Frame -->
+        <article class="feature-card reverse">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="f4Tag">实时路径追踪工作台</span>
+            <h3 data-i18n="f4Title">四形态实时切换 · 非线性高程曲线 · 电影镜头感</h3>
+            <p data-i18n="f4Desc">
+              从立体微缩沙盘到纯正射制图，所有形态、高程曲线、太阳光影与构图布局均在 GPU 上实时响应，零侧面拉丝。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="f4p1"><code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换，独立隔离底座四壁</li>
+              <li data-i18n="f4p2">非线性高程曲线 + 等高阶梯，GPU 零重建秒级压平低地或突出山脊</li>
+              <li data-i18n="f4p3">支持顶面正射影像贴图叠加、长焦景深（DoF）与构图布局框</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="media-tabs" role="tablist">
+              <button class="media-tab active" type="button" data-wb-src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png" data-i18n="wbTab1">纯正射俯视 · 布局框</button>
+              <button class="media-tab" type="button" data-wb-src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png" data-i18n="wbTab2">立体微缩沙盘 · 景深</button>
+            </div>
+            <div class="shot-frame" id="wb-shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png">
+              <img id="wb-shot-img" src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png" alt="Terray Workbench Views" loading="lazy" />
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Controls & Quick Specs Bento -->
+    <section id="controls" class="section wrap">
+      <div class="bento-grid">
+        <div class="bento-card">
+          <h3 data-i18n="b1Title">极致轻量，零配置秒开</h3>
+          <p data-i18n="b1Desc">macOS 安装包仅 <code>4.8MB</code>，无需安装 Python 或 GDAL，纯离线双击即用；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。</p>
+        </div>
+
+        <div class="bento-card">
+          <h3 data-i18n="b2Title">基础视口操作</h3>
+          <div class="control-list" id="control-list"></div>
+        </div>
+
+        <div class="bento-card">
+          <h3 data-i18n="b3Title">持续公测与反馈</h3>
+          <p data-i18n="b3Desc">Terray 正在快速迭代公测中。如遇问题或有功能建议，欢迎在 <a href="https://github.com/OpenQGIS/Terray/issues" target="_blank" rel="noopener" style="color:var(--accent);font-weight:500;">GitHub Issues</a> 留言反馈。</p>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -86,118 +186,119 @@
     <div class="wrap footer-inner">
       <span>Copyright © 2026 Terray · OpenQGIS</span>
       <div class="footer-links">
-        <a id="ft-github" href="https://github.com/OpenQGIS/Terray" target="_blank" rel="noopener">GitHub</a>
-        <a id="ft-issues" href="https://github.com/OpenQGIS/Terray/issues" target="_blank" rel="noopener" data-i18n="ftIssues">问题反馈</a>
-        <a id="ft-releases" href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/OpenQGIS/Terray" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/OpenQGIS/Terray/releases" target="_blank" rel="noopener">Releases</a>
+        <a href="https://github.com/OpenQGIS/Terray/issues" target="_blank" rel="noopener" data-i18n="ftIssues">问题反馈</a>
       </div>
     </div>
   </footer>
 
-  <script>
-    // =========================================================================
-    // 配置区：发布到 GitHub 时，只需修改这里的仓库路径与画廊图片
-    // =========================================================================
-    const CONFIG = {
-      githubRepo: "OpenQGIS/Terray",
-      macAsset: "Terray_0.1.0_macos_arm64.dmg",
-      winAsset: "Terray_0.1.0_windows_x64.zip",
-      // 渲染预览图列表（v0.2.0-beta 新特性在前，后接 v0.1.0-beta 经典视图）
-      gallery: [
-        {
-          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png",
-          titleZh: "v0.2 双栏导出：纯正射 GIS 与 NoData 透明通道",
-          titleEn: "v0.2 Dual-Pane Export: True Ortho GIS & Alpha NoData",
-          descZh: "纯正射 GIS 导出：支持 GeoTIFF / PNG / JPEG、NoData 透明背景与 EPSG 坐标系写入",
-          descEn: "True Ortho GIS export with GeoTIFF / PNG / JPEG, transparent NoData alpha & embedded EPSG CRS",
-          palette: ["#182026", "#2c4a3d", "#7c9683", "#e5a93c"]
-        },
-        {
-          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-21-29.png",
-          titleZh: "QGIS 实测叠加：严丝合缝的地理坐标闭环",
-          titleEn: "Seamless GIS Overlay Back in QGIS",
-          descZh: "导出的纯正射 GeoTIFF 直接拖入 QGIS 与底图精准对齐",
-          descEn: "Exported True Ortho GeoTIFF aligns seamlessly with basemaps in QGIS",
-          palette: ["#151d26", "#264653", "#4a7c8c", "#d8c3a5"]
-        },
-        {
-          src: "./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png",
-          titleZh: "v0.2 工作台：俯视正射、布局框与运行日志",
-          titleEn: "v0.2 Workbench: Top-Down Ortho, Layout Frame & Log Popover",
-          descZh: "四川 12.5m DEM 纯正射顶视图，新增布局框与运行日志面板",
-          descEn: "Top-down ortho view of Sichuan 12.5m DEM with layout frame & runtime log popover",
-          palette: ["#1b1c20", "#3d405b", "#81b29a", "#f2cc8f"]
-        },
-        {
-          src: "./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png",
-          titleZh: "Terray 桌面工作台与实时光影控制",
-          titleEn: "Terray Desktop Workbench & Interactive Lighting",
-          descZh: "",
-          descEn: "",
-          palette: ["#1b1c20", "#3d405b", "#81b29a", "#f2cc8f"]
-        },
-        {
-          src: "./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png",
-          titleZh: "超大 BigTIFF 流式读头与 2D 框选裁剪",
-          titleEn: "Streaming BigTIFF Loader & 2D ROI Pre-Crop",
-          descZh: "省级 4.85 GB GeoTIFF 毫秒级概览与鼠标拉框裁剪",
-          descEn: "Instant overview & interactive ROI crop on 4.85 GB provincial GeoTIFF",
-          palette: ["#151d26", "#264653", "#4a7c8c", "#d8c3a5"]
-        },
-        {
-          src: "./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png",
-          titleZh: "四川 12.5m DEM 实景渲染（4096 × 1483）",
-          titleEn: "Sichuan 12.5m DEM Path-Traced Render (4096 × 1483)",
-          descZh: "四川盆地与川西高原过渡带实测渲染",
-          descEn: "Sichuan Basin to Western Sichuan Plateau render",
-          palette: ["#182026", "#2c4a3d", "#7c9683", "#e5a93c"]
-        }
-      ]
-    };
+  <!-- Click-to-Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
 
+  <script>
     const I18N = {
       zh: {
+        navFeatures: "核心特性",
+        navControls: "基础操作",
         navDownload: "下载",
-        navGallery: "预览",
-        navShortcuts: "操作",
-        tagline: "原生全平台 3D 高度场路径追踪渲染器 — 专为 GIS 地形与高程数据打造。",
-        spec1: "<strong>极致轻量，零配置秒开</strong>：Windows 绿色包仅 <code>4.1MB</code>、macOS 安装包仅 <code>4.8MB</code>，无需 Python / GDAL 环境，纯离线双击即用。",
-        spec2: "<strong>4.85GB 省级 DEM 极速预裁剪</strong>：无需提前用 GIS 切图，软件内置 2D 山体阴影预裁剪，不爆内存。",
-        spec3: "<strong>四形态实时切换，零侧面拉丝</strong>：支持 <code>方块 / 多边形 / 双线性 / 双三次</code> 4 种地形形态，不规则 NoData 边界自动干净镂空。",
-        spec4: "<strong>非线性高程拉伸与阶梯</strong>：实时调节高程曲线，轻松压平低地或突出山脊起伏（并支持等高阶梯效果），GPU 零重建秒级响应。",
-        spec5: "<strong>支持贴图与电影镜头质感</strong>：支持顶面正射影像贴图叠加，自带长焦压缩、物理光圈景深（DoF）与构图布局框，一键出“微缩沙盘”大片。",
-        spec6: "<strong>纯正射 GIS 导出 + 3D 模型闭环</strong>：双栏实时预览导出，支持 <code>常规视图 / 纯正射 GIS / 3D 模型</code>；支持 <code>GeoTIFF / PNG / JPG</code>、NoData 透明通道与完整坐标系（EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>）无缝回拖 QGIS / ArcGIS，并支持 <code>OBJ / PLY</code> 导出。",
+        heroBadge: "v0.2.0-beta 公测 · 支持纯正射 GIS 导出与透明通道",
+        heroTitle: "原生 GPU 3D 地形路径追踪渲染器",
+        heroSub: "专为 GIS 高程数据（DEM）打造。仅 4.8MB 独立包，无需 Python / GDAL 环境，纯离线双击秒开，一键输出电影级立体地形与带坐标纯正射图。",
         allReleases: "全部版本",
-        dlNote: "免费版纯离线运行；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。",
-        secGallery: "渲染预览 / Gallery",
-        secShortcuts: "基础操作 / Controls",
+        pill1: "纯离线运行 · 零依赖",
+        pill2: "Metal / DX12 / Vulkan",
+        pill3: "GeoTIFF / PNG / JPG",
+        pill4: "OBJ / PLY 3D 导出",
+        featHeading: "所见即所得，每一项能力都为 GIS 制图而生",
+        featSub: "点击任意截图可放大查看细节",
+        f1Tag: "v0.2 新增 · 双栏导出",
+        f1Title: "纯正射 GIS 导出与 NoData 透明通道",
+        f1Desc: "全新双栏实时预览导出窗，集成常规视图、纯正射 GIS 与 3D 模型三大模式，不破坏主视口视角即可输出高精成图。",
+        f1p1: "支持 <code>GeoTIFF / PNG / JPEG</code>，按 DEM 原始比例无畸变输出",
+        f1p2: "一键开启 <strong>NoData 透明背景</strong>，自定义采样画质（SPP）",
+        f1p3: "同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出",
+        f2Tag: "GIS 坐标闭环",
+        f2Title: "自带地理坐标系，无缝回拖 QGIS / ArcGIS",
+        f2Desc: "输入输出全面打通地理参考，导出的纯正射地形渲染图可直接作为高质量山体阴影底图叠回 GIS 工程。",
+        f2p1: "自动写入 <code>GeoTIFF</code> 地理标签（含 EPSG）或 <code>.pgw / .jpw + .prj</code>",
+        f2p2: "与现有矢量边界、水系、路网及地形底图严丝合缝，零偏移",
+        f2p3: "透明 NoData 区域自动镂空，叠加多层地图干净利落",
+        f3Tag: "超大 DEM 流式加载",
+        f3Title: "4.85GB 省级 DEM 极速预裁剪，不爆内存",
+        f3Desc: "无需提前打开 GIS 软件做裁切。直接拖入超大省级 BigTIFF / GeoTIFF，毫秒级生成 2D 山体阴影概览，框选即加载。",
+        f3p1: "内置 2D 山体阴影预裁剪窗，支持鼠标拉框与滚轮缩放",
+        f3p2: "局部原生高精度与全幅抽稀自由切换，显存与内存占用可控",
+        f3p3: "不规则省界 / 流域 NoData 边界自动识别并干净镂空",
+        f4Tag: "实时路径追踪工作台",
+        f4Title: "四形态实时切换 · 非线性高程曲线 · 电影镜头感",
+        f4Desc: "从立体微缩沙盘到纯正射制图，所有形态、高程曲线、太阳光影与构图布局均在 GPU 上实时响应，零侧面拉丝。",
+        f4p1: "<code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换，独立隔离底座四壁",
+        f4p2: "非线性高程曲线 + 等高阶梯，GPU 零重建秒级压平低地或突出山脊",
+        f4p3: "支持顶面正射影像贴图叠加、长焦景深（DoF）与构图布局框",
+        wbTab1: "纯正射俯视 · 布局框",
+        wbTab2: "立体微缩沙盘 · 景深",
+        b1Title: "极致轻量，零配置秒开",
+        b1Desc: "macOS 安装包仅 <code>4.8MB</code>，无需安装 Python 或 GDAL，纯离线双击即用；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。",
+        b2Title: "基础视口操作",
+        b3Title: "持续公测与反馈",
+        b3Desc: "Terray 正在快速迭代公测中。如遇问题或有功能建议，欢迎在 <a href=\"https://github.com/OpenQGIS/Terray/issues\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent);font-weight:500;\">GitHub Issues</a> 留言反馈。",
         ftIssues: "问题反馈",
-        prev: "Prev",
-        next: "Next",
-        shortcuts: [
+        controls: [
           ["左键拖拽", "旋转视角（轨道环绕）"],
           ["右键 / 中键 / Shift+拖拽", "平移地形视口"],
           ["滚轮滚动", "缩放视距（0.02× ~ 6.0×）"]
         ]
       },
       en: {
+        navFeatures: "Features",
+        navControls: "Controls",
         navDownload: "Download",
-        navGallery: "Gallery",
-        navShortcuts: "Controls",
-        tagline: "A native cross-platform interactive path tracing renderer for GIS height maps & DEMs.",
-        spec1: "<strong>Ultra-Light & Zero Setup</strong>: Only <code>4.1MB</code> on Windows (portable) and <code>4.8MB</code> on macOS — no Python or GDAL needed, runs 100% offline.",
-        spec2: "<strong>Fast Pre-Crop on 4.85GB DEMs</strong>: Built-in 2D hillshade pre-cropping with no external GIS clipping needed and zero memory blowup.",
-        spec3: "<strong>4 Surface Modes, Zero Wall Stretching</strong>: Switch between <code>Voxel / Polygon / Bilinear / Bicubic</code> in real time with clean irregular NoData cutout.",
-        spec4: "<strong>Nonlinear Elevation Curve & Terracing</strong>: Shape elevation curves in real time to flatten lowlands or accentuate ridges (plus stepped contour terraces) with instant GPU response.",
-        spec5: "<strong>Texture Overlay & Cinema Lens</strong>: Top-surface orthophoto overlay, telephoto compression, physical Depth of Field (DoF) & framing layout guides for miniature diorama renders.",
-        spec6: "<strong>True Ortho GIS + 3D Mesh Export</strong>: Dual-pane export modal for <code>Standard / True Ortho GIS / 3D Mesh</code>; supports <code>GeoTIFF / PNG / JPG</code> with transparent NoData alpha & full CRS (EPSG / <code>.pgw</code> / <code>.jpw</code> + <code>.prj</code>) ready for QGIS / ArcGIS, plus <code>OBJ / PLY</code> export.",
+        heroBadge: "v0.2.0-beta · True Ortho GIS Export & Transparent NoData",
+        heroTitle: "Native GPU Path-Tracing Renderer for GIS Terrains",
+        heroSub: "Built for DEM elevation data. Just 4.8MB with zero Python/GDAL dependencies — launches offline in an instant for cinematic 3D relief and georeferenced True Ortho maps.",
         allReleases: "All Releases",
-        dlNote: "Free edition runs 100% offline. Requires a Metal (macOS 12+) or DX12 / Vulkan capable GPU.",
-        secGallery: "Gallery",
-        secShortcuts: "Controls",
+        pill1: "100% Offline · Zero Setup",
+        pill2: "Metal / DX12 / Vulkan",
+        pill3: "GeoTIFF / PNG / JPG",
+        pill4: "OBJ / PLY 3D Export",
+        featHeading: "Purpose-built for modern GIS cartography",
+        featSub: "Click any screenshot to inspect full-resolution detail",
+        f1Tag: "New in v0.2 · Dual-Pane Export",
+        f1Title: "True Ortho GIS Export & Transparent NoData",
+        f1Desc: "A dedicated dual-pane export modal with live preview across Standard, True Ortho GIS, and 3D Mesh modes — without disturbing your main viewport camera.",
+        f1p1: "Export <code>GeoTIFF / PNG / JPEG</code> matching exact native DEM aspect ratio",
+        f1p2: "One-click <strong>transparent NoData alpha</strong> and configurable SPP quality",
+        f1p3: "Also exports <code>OBJ / PLY</code> 3D terrain meshes in one click",
+        f2Tag: "Full GIS Round-Trip",
+        f2Title: "Embedded CRS — Drop Straight Back into QGIS / ArcGIS",
+        f2Desc: "Complete georeferencing from input to output so your path-traced terrain renders drop seamlessly onto existing GIS projects.",
+        f2p1: "Writes <code>GeoTIFF</code> CRS tags (EPSG) or <code>.pgw / .jpw + .prj</code> sidecars",
+        f2p2: "Pixel-accurate alignment with vector boundaries, hydrology, and basemaps",
+        f2p3: "Clean transparent NoData cutout for effortless multi-layer cartography",
+        f3Tag: "Streaming BigTIFF",
+        f3Title: "Fast Pre-Crop on 4.85GB Provincial DEMs",
+        f3Desc: "No external GIS clipping needed. Drop in multi-gigabyte BigTIFFs for an instant 2D hillshade overview and interactive ROI selection without blowing memory.",
+        f3p1: "Built-in 2D hillshade pre-cropper with drag-box selection and deep zoom",
+        f3p2: "Switch freely between native local resolution and full-extent overview",
+        f3p3: "Automatic irregular boundary cutout for clipped provincial or basin DEMs",
+        f4Tag: "Real-Time Path Tracing",
+        f4Title: "4 Surface Modes · Nonlinear Curves · Cinema Lens",
+        f4Desc: "From miniature 3D dioramas to top-down ortho maps, every geometry mode, elevation curve, lighting angle, and layout frame updates live on GPU with zero wall stretching.",
+        f4p1: "Switch <code>Voxel / Polygon / Bilinear / Bicubic</code> live with isolated base walls",
+        f4p2: "Nonlinear elevation curve & contour terraces with zero GPU rebuild lag",
+        f4p3: "Top-surface orthophoto overlay, telephoto DoF & framing layout guides",
+        wbTab1: "Top-Down Ortho · Layout",
+        wbTab2: "3D Diorama · DoF",
+        b1Title: "Ultra-Light & Zero Setup",
+        b1Desc: "Only <code>4.8MB</code> macOS installer — no Python or GDAL needed, runs 100% offline. Requires a Metal (macOS 12+) or DX12 / Vulkan capable GPU.",
+        b2Title: "Viewport Controls",
+        b3Title: "Public Beta & Feedback",
+        b3Desc: "Terray is actively evolving. Share feedback, bug reports, or feature requests on <a href=\"https://github.com/OpenQGIS/Terray/issues\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--accent);font-weight:500;\">GitHub Issues</a>.",
         ftIssues: "Issues",
-        prev: "Prev",
-        next: "Next",
-        shortcuts: [
+        controls: [
           ["Left Drag", "Orbit camera around terrain"],
           ["Right / Middle / Shift + Drag", "Pan terrain viewport"],
           ["Mouse Wheel", "Zoom in / out (0.02× – 6.0×)"]
@@ -206,114 +307,11 @@
     };
 
     let lang = "zh";
-    let currentSlide = 0;
 
-    function wireRepoLinks() {
-      const base = `https://github.com/${CONFIG.githubRepo}`;
-      document.getElementById("nav-github").href = base;
-      document.getElementById("ft-github").href = base;
-      document.getElementById("ft-issues").href = `${base}/issues`;
-      document.getElementById("ft-releases").href = `${base}/releases`;
-      document.getElementById("dl-mac").href = `${base}/releases/latest/download/${CONFIG.macAsset}`;
-      document.getElementById("dl-win").href = `${base}/releases/latest/download/${CONFIG.winAsset}`;
-      document.getElementById("dl-all").href = `${base}/releases`;
-    }
-
-    function buildPlaceholderSvg(palette, idx) {
-      const [bg, dark, mid, sun] = palette;
-      const ridges = [
-        "M0,340 L150,240 L260,275 L410,150 L540,220 L680,175 L820,270 L960,340 L960,540 L0,540 Z",
-        "M0,360 L190,260 L340,210 L490,255 L640,140 L790,235 L960,310 L960,540 L0,540 Z",
-        "M0,370 L120,370 L120,310 L240,310 L240,240 L380,240 L380,170 L540,170 L540,230 L680,230 L680,290 L820,290 L820,350 L960,350 L960,540 L0,540 Z"
-      ][idx % 3];
-      return `
-        <svg viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
-          <defs>
-            <linearGradient id="sky-${idx}" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="${bg}" />
-              <stop offset="100%" stop-color="${dark}" />
-            </linearGradient>
-            <linearGradient id="mtn-${idx}" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stop-color="${mid}" />
-              <stop offset="100%" stop-color="${dark}" />
-            </linearGradient>
-          </defs>
-          <rect width="960" height="540" fill="url(#sky-${idx})" />
-          <circle cx="740" cy="115" r="36" fill="${sun}" opacity="0.88" />
-          <path d="${ridges}" fill="url(#mtn-${idx})" opacity="0.92" />
-          <path d="M0,410 L960,410 L960,540 L0,540 Z" fill="${bg}" opacity="0.72" />
-        </svg>
-      `;
-    }
-
-    function renderGallery() {
-      const stage = document.getElementById("gallery-stage");
-      const pager = document.getElementById("gallery-pager");
-      const desc = document.getElementById("gallery-desc");
-      const item = CONFIG.gallery[currentSlide];
-      const title = lang === "zh" ? item.titleZh : item.titleEn;
-      const caption = lang === "zh" ? item.descZh : item.descEn;
-
-      stage.innerHTML = "";
-      const img = new Image();
-      img.alt = title;
-      img.onload = () => {
-        stage.innerHTML = "";
-        stage.appendChild(img);
-      };
-      img.onerror = () => {
-        stage.innerHTML = `
-          <div class="gallery-placeholder">
-            ${buildPlaceholderSvg(item.palette, currentSlide)}
-            <div class="gallery-caption-overlay">
-              <strong>${title}</strong>
-              <span>${item.src}</span>
-            </div>
-          </div>
-        `;
-      };
-      img.src = item.src;
-
-      desc.textContent = caption;
-
-      pager.innerHTML = "";
-      CONFIG.gallery.forEach((_, idx) => {
-        const btn = document.createElement("button");
-        btn.type = "button";
-        btn.className = "pager-btn" + (idx === currentSlide ? " active" : "");
-        btn.textContent = String(idx);
-        btn.onclick = () => {
-          currentSlide = idx;
-          renderGallery();
-        };
-        pager.appendChild(btn);
-      });
-
-      const prevBtn = document.createElement("button");
-      prevBtn.type = "button";
-      prevBtn.className = "pager-btn";
-      prevBtn.textContent = I18N[lang].prev;
-      prevBtn.onclick = () => {
-        currentSlide = (currentSlide - 1 + CONFIG.gallery.length) % CONFIG.gallery.length;
-        renderGallery();
-      };
-      pager.appendChild(prevBtn);
-
-      const nextBtn = document.createElement("button");
-      nextBtn.type = "button";
-      nextBtn.className = "pager-btn";
-      nextBtn.textContent = I18N[lang].next;
-      nextBtn.onclick = () => {
-        currentSlide = (currentSlide + 1) % CONFIG.gallery.length;
-        renderGallery();
-      };
-      pager.appendChild(nextBtn);
-    }
-
-    function renderShortcuts() {
-      const grid = document.getElementById("shortcut-grid");
-      grid.innerHTML = I18N[lang].shortcuts
-        .map(([k, v]) => `<div class="shortcut-row"><kbd>${k}</kbd><span>${v}</span></div>`)
+    function renderControls() {
+      const el = document.getElementById("control-list");
+      el.innerHTML = I18N[lang].controls
+        .map(([k, v]) => `<div class="control-row"><kbd>${k}</kbd><span>${v}</span></div>`)
         .join("");
     }
 
@@ -325,8 +323,7 @@
         if (dict[key]) el.innerHTML = dict[key];
       });
       document.getElementById("lang-toggle").textContent = lang === "zh" ? "EN" : "中文";
-      renderShortcuts();
-      renderGallery();
+      renderControls();
     }
 
     document.getElementById("lang-toggle").addEventListener("click", () => {
@@ -334,7 +331,43 @@
       applyLang();
     });
 
-    wireRepoLinks();
+    // Workbench card tab switcher
+    const wbTabs = document.querySelectorAll(".media-tab");
+    const wbImg = document.getElementById("wb-shot-img");
+    const wbFrame = document.getElementById("wb-shot-frame");
+    wbTabs.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        wbTabs.forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        const src = btn.getAttribute("data-wb-src");
+        wbImg.src = src;
+        wbFrame.setAttribute("data-zoom", src);
+      });
+    });
+
+    // Click-to-zoom Lightbox
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    document.querySelectorAll("[data-zoom]").forEach((el) => {
+      el.addEventListener("click", () => {
+        const src = el.getAttribute("data-zoom");
+        if (!src) return;
+        lightboxImg.src = src;
+        lightbox.classList.add("open");
+        lightbox.setAttribute("aria-hidden", "false");
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightbox.setAttribute("aria-hidden", "true");
+    }
+
+    lightbox.addEventListener("click", closeLightbox);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
     applyLang();
   </script>
 </body>
