@@ -134,27 +134,44 @@
           </div>
         </article>
 
-        <!-- 4. Workbench: 4 Modes, Elevation Curve, Texture, DoF & Layout Frame -->
+        <!-- 4. Top-Down Ortho & Layout Frame (v0.2) -->
         <article class="feature-card reverse">
           <div class="feature-text">
-            <span class="feature-tag" data-i18n="f4Tag">实时路径追踪工作台</span>
-            <h3 data-i18n="f4Title">四形态实时切换 · 非线性高程曲线 · 电影镜头感</h3>
+            <span class="feature-tag" data-i18n="f4Tag">v0.2 新增 · 布局与正射</span>
+            <h3 data-i18n="f4Title">纯正射俯视制图、构图布局框与非线性高程曲线</h3>
             <p data-i18n="f4Desc">
-              从立体微缩沙盘到纯正射制图，所有形态、高程曲线、太阳光影与构图布局均在 GPU 上实时响应，零侧面拉丝。
+              一键切入 90° 纯正射俯视视角，配合构图布局框与非线性高程曲线，轻松压平低地或突出山脊起伏，GPU 零重建秒级响应。
             </p>
             <ul class="feature-points">
-              <li data-i18n="f4p1"><code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换，独立隔离底座四壁</li>
-              <li data-i18n="f4p2">非线性高程曲线 + 等高阶梯，GPU 零重建秒级压平低地或突出山脊</li>
-              <li data-i18n="f4p3">支持顶面正射影像贴图叠加、长焦景深（DoF）与构图布局框</li>
+              <li data-i18n="f4p1">非线性高程曲线 + 等高阶梯，实时精细塑形</li>
+              <li data-i18n="f4p2">新增构图布局框与运行日志面板，所见即所得控制成图范围</li>
+              <li data-i18n="f4p3">支持顶面正射影像贴图叠加，侧面零拉丝</li>
             </ul>
           </div>
           <div class="feature-media">
-            <div class="media-tabs" role="tablist">
-              <button class="media-tab active" type="button" data-wb-src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png" data-i18n="wbTab1">纯正射俯视 · 布局框</button>
-              <button class="media-tab" type="button" data-wb-src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png" data-i18n="wbTab2">立体微缩沙盘 · 景深</button>
+            <div class="shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png">
+              <img src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png" alt="Terray v0.2 Top-Down Ortho & Layout Frame" loading="lazy" />
             </div>
-            <div class="shot-frame" id="wb-shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png">
-              <img id="wb-shot-img" src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-23-20.png" alt="Terray Workbench Views" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 5. 4 Surface Modes & Cinema Diorama -->
+        <article class="feature-card">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="f5Tag">实时路径追踪工作台</span>
+            <h3 data-i18n="f5Title">四形态实时切换 · 电影级微缩沙盘质感</h3>
+            <p data-i18n="f5Desc">
+              原生 GPU 路径追踪引擎，物理天空、柔和阴影与山谷暗部补光实时联动；配合长焦压缩与物理光圈景深（DoF），普通 DEM 一键变立体沙盘大片。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="f5p1"><code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换</li>
+              <li data-i18n="f5p2">严格隔离顶面与底座四壁，彻底告别侧面拉丝</li>
+              <li data-i18n="f5p3"><code>18mm–135mm</code> 等效焦段 + 物理景深（DoF）+ 3D ViewCube</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png">
+              <img src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-07-35.png" alt="Terray 3D Diorama Workbench" loading="lazy" />
             </div>
           </div>
         </article>
@@ -232,14 +249,18 @@
         f3p1: "内置 2D 山体阴影预裁剪窗，支持鼠标拉框与滚轮缩放",
         f3p2: "局部原生高精度与全幅抽稀自由切换，显存与内存占用可控",
         f3p3: "不规则省界 / 流域 NoData 边界自动识别并干净镂空",
-        f4Tag: "实时路径追踪工作台",
-        f4Title: "四形态实时切换 · 非线性高程曲线 · 电影镜头感",
-        f4Desc: "从立体微缩沙盘到纯正射制图，所有形态、高程曲线、太阳光影与构图布局均在 GPU 上实时响应，零侧面拉丝。",
-        f4p1: "<code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换，独立隔离底座四壁",
-        f4p2: "非线性高程曲线 + 等高阶梯，GPU 零重建秒级压平低地或突出山脊",
-        f4p3: "支持顶面正射影像贴图叠加、长焦景深（DoF）与构图布局框",
-        wbTab1: "纯正射俯视 · 布局框",
-        wbTab2: "立体微缩沙盘 · 景深",
+        f4Tag: "v0.2 新增 · 布局与正射",
+        f4Title: "纯正射俯视制图、构图布局框与非线性高程曲线",
+        f4Desc: "一键切入 90° 纯正射俯视视角，配合构图布局框与非线性高程曲线，轻松压平低地或突出山脊起伏，GPU 零重建秒级响应。",
+        f4p1: "非线性高程曲线 + 等高阶梯，实时精细塑形",
+        f4p2: "新增构图布局框与运行日志面板，所见即所得控制成图范围",
+        f4p3: "支持顶面正射影像贴图叠加，侧面零拉丝",
+        f5Tag: "实时路径追踪工作台",
+        f5Title: "四形态实时切换 · 电影级微缩沙盘质感",
+        f5Desc: "原生 GPU 路径追踪引擎，物理天空、柔和阴影与山谷暗部补光实时联动；配合长焦压缩与物理光圈景深（DoF），普通 DEM 一键变立体沙盘大片。",
+        f5p1: "<code>方块 / 多边形 / 双线性 / 双三次</code> 四形态实时切换",
+        f5p2: "严格隔离顶面与底座四壁，彻底告别侧面拉丝",
+        f5p3: "<code>18mm–135mm</code> 等效焦段 + 物理景深（DoF）+ 3D ViewCube",
         b1Title: "极致轻量，零配置秒开",
         b1Desc: "macOS 安装包仅 <code>4.8MB</code>，无需安装 Python 或 GDAL，纯离线双击即用；需要支持 Metal (macOS 12+) 或 DX12 / Vulkan 的显卡。",
         b2Title: "基础视口操作",
@@ -284,14 +305,18 @@
         f3p1: "Built-in 2D hillshade pre-cropper with drag-box selection and deep zoom",
         f3p2: "Switch freely between native local resolution and full-extent overview",
         f3p3: "Automatic irregular boundary cutout for clipped provincial or basin DEMs",
-        f4Tag: "Real-Time Path Tracing",
-        f4Title: "4 Surface Modes · Nonlinear Curves · Cinema Lens",
-        f4Desc: "From miniature 3D dioramas to top-down ortho maps, every geometry mode, elevation curve, lighting angle, and layout frame updates live on GPU with zero wall stretching.",
-        f4p1: "Switch <code>Voxel / Polygon / Bilinear / Bicubic</code> live with isolated base walls",
-        f4p2: "Nonlinear elevation curve & contour terraces with zero GPU rebuild lag",
-        f4p3: "Top-surface orthophoto overlay, telephoto DoF & framing layout guides",
-        wbTab1: "Top-Down Ortho · Layout",
-        wbTab2: "3D Diorama · DoF",
+        f4Tag: "New in v0.2 · Layout & Ortho",
+        f4Title: "Top-Down Ortho Cartography, Layout Frame & Elevation Curve",
+        f4Desc: "Snap to a 90° top-down ortho view with framing layout guides and real-time nonlinear elevation curves — flatten lowlands or accentuate ridges on GPU with zero rebuild lag.",
+        f4p1: "Nonlinear elevation curve & stepped contour terraces in real time",
+        f4p2: "New layout frame & runtime log popover for WYSIWYG framing",
+        f4p3: "Top-surface orthophoto overlay with zero side-wall stretching",
+        f5Tag: "Real-Time Path Tracing",
+        f5Title: "4 Surface Modes · Miniature Diorama Cinema Lens",
+        f5Desc: "Native GPU path tracing with physical sky, soft shadows, and canyon shadow fill. Pair telephoto compression with physical Depth of Field (DoF) for instant diorama renders.",
+        f5p1: "Switch <code>Voxel / Polygon / Bilinear / Bicubic</code> live",
+        f5p2: "Strictly isolated top surface and matte base walls — zero wall stretching",
+        f5p3: "<code>18mm–135mm</code> focal length, physical DoF & 3D ViewCube",
         b1Title: "Ultra-Light & Zero Setup",
         b1Desc: "Only <code>4.8MB</code> macOS installer — no Python or GDAL needed, runs 100% offline. Requires a Metal (macOS 12+) or DX12 / Vulkan capable GPU.",
         b2Title: "Viewport Controls",
@@ -329,20 +354,6 @@
     document.getElementById("lang-toggle").addEventListener("click", () => {
       lang = lang === "zh" ? "en" : "zh";
       applyLang();
-    });
-
-    // Workbench card tab switcher
-    const wbTabs = document.querySelectorAll(".media-tab");
-    const wbImg = document.getElementById("wb-shot-img");
-    const wbFrame = document.getElementById("wb-shot-frame");
-    wbTabs.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        wbTabs.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const src = btn.getAttribute("data-wb-src");
-        wbImg.src = src;
-        wbFrame.setAttribute("data-zoom", src);
-      });
     });
 
     // Click-to-zoom Lightbox
