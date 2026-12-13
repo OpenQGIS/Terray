@@ -1,9 +1,9 @@
 # Terray
 
-原生全平台 3D 高度场路径追踪渲染器（macOS Metal / Windows DX12 & Vulkan），专为 GIS 地形与高程数据（DEM）打造。
+原生全平台 3D 高度场路径追踪渲染器（macOS / Windows ），专为 GIS 地形与高程数据（DEM）打造。
 
-- **官网**：https://openqgis.github.io/Terray/
-- **下载（v0.2.0-beta）**：https://github.com/OpenQGIS/Terray/releases/latest
+- **功能介绍**： https://openqgis.github.io/Terray/
+- **下载**：https://github.com/OpenQGIS/Terray/releases/latest
 
 ![Terray 3D Path-Traced Terrain Workbench](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png)
 
