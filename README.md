@@ -3,7 +3,7 @@
 原生全平台 3D 高度场路径追踪渲染器（macOS Metal / Windows Vulkan & DX12），专为 GIS 地形与高程数据（DEM）打造。
 
 - **官网**：https://openqgis.github.io/Terray/
-- **下载（v0.3.0）**：https://github.com/OpenQGIS/Terray/releases/latest
+- **下载（v0.4.0）**：https://github.com/OpenQGIS/Terray/releases/latest
 
 ![Terray 3D Path-Traced Terrain Workbench](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png)
 
@@ -25,7 +25,8 @@
 ![Streaming BigTIFF 2D ROI Pre-Crop](./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-28.png)
 
 ### 4. 四形态实时切换 · 非线性高程曲线 · 布局框与电影镜头感
-- **极致轻量，零配置秒开**：macOS 安装包仅 `5.0MB`，无需 Python / GDAL 环境，纯离线双击即用；支持界面自由缩放（`90%–140%`）与多档显卡自适应。
+- **极致轻量，零配置秒开**：macOS 安装包仅 `5.1MB`（Windows `4.4MB`），无需 Python / GDAL 环境，纯离线双击即用；支持界面自由缩放（`90%–140%`）与多档显卡自适应。
+- **工程持久化与自由调色（v0.4.0）**：支持 `.terray` 工程文件与 `.terray-preset` 光影预设保存/打开、2–16 色标渐变编辑器与色带/单色白模一键切换、自然/棚拍/暖金/冷调光影色调与自定义基座侧壁配色。
 - **四形态实时切换，零侧面拉丝**：`方块 / 多边形 / 双线性 / 双三次` 4 种地形形态，独立隔离底座四壁。
 - **非线性高程拉伸与阶梯**：实时调节高程曲线与等高阶梯，GPU 零重建秒级响应。
 - **贴图与镜头质感**：支持顶面正射影像贴图叠加、长焦压缩、物理光圈景深（DoF）、视口实时降噪与构图布局框。
