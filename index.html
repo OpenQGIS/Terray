@@ -55,8 +55,8 @@
         <span data-i18n="pill4">OBJ / PLY 3D 导出</span>
       </div>
 
-      <div class="hero-shot" data-zoom="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png">
-        <img src="./shotscreen/0.1-beta/Snipaste_2026-12-12_22-08-51.png" alt="Terray 3D Path-Traced Terrain Workbench" />
+      <div class="hero-shot" data-zoom="./shotscreen/1.0/Snipaste_2026-12-31_13-26-44.png">
+        <img src="./shotscreen/1.0/Snipaste_2026-12-31_13-26-44.png" alt="Terray 1.0 3D Path-Traced Terrain Workbench & Scene Gallery" />
       </div>
     </section>
 
@@ -69,28 +69,70 @@
       </div>
 
       <div class="feature-stack">
-        <!-- 1. True Ortho GIS Export (v0.2) -->
+        <!-- 1. Multi-Mode Export (v1.0) -->
         <article class="feature-card">
           <div class="feature-text">
-            <span class="feature-tag" data-i18n="f1Tag">双栏实时导出</span>
-            <h3 data-i18n="f1Title">纯正射 GIS 导出与 NoData 透明通道</h3>
+            <span class="feature-tag" data-i18n="f1Tag">全能渲染导出</span>
+            <h3 data-i18n="f1Title">视口渲染、地理正射与 3D 模型一站式导出</h3>
             <p data-i18n="f1Desc">
-              全新双栏实时预览导出窗，集成常规视图、纯正射 GIS 与 3D 模型三大模式，不破坏主视口视角即可输出高精成图。
+              全新双栏实时预览导出窗，集成视口渲染、地理正射与 3D 模型三大模式，不破坏主视口视角即可按需输出多通道高精成图。
             </p>
             <ul class="feature-points">
-              <li data-i18n="f1p1">支持 <code>GeoTIFF / PNG / JPEG</code>，按 DEM 原始比例无畸变输出</li>
-              <li data-i18n="f1p2">一键开启 <strong>NoData 透明背景</strong>，自定义采样画质（SPP）</li>
-              <li data-i18n="f1p3">同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出</li>
+              <li data-i18n="f1p1">支持 <code>PNG / JPEG / TIFF</code>，可选 <strong>透明背景</strong>、<strong>地面投影</strong>、<strong>法向图</strong> 与 <strong>16-bit 深度图</strong></li>
+              <li data-i18n="f1p2">可视化采样画质条（<code>32–512 SPP</code>），最高支持 <strong>16K</strong> 超清输出</li>
+              <li data-i18n="f1p3">同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出，直达右侧运镜视频入口</li>
             </ul>
           </div>
           <div class="feature-media">
-            <div class="shot-frame" data-zoom="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png">
-              <img src="./shotscreen/0.2-beta/Snipaste_2026-12-13_13-08-39.png" alt="Terray v0.2 True Ortho GIS Export Modal" loading="lazy" />
+            <div class="shot-frame" data-zoom="./shotscreen/1.0/Snipaste_2026-12-31_13-27-53.png">
+              <img src="./shotscreen/1.0/Snipaste_2026-12-31_13-27-53.png" alt="Terray 1.0 Multi-Mode Export Modal" loading="lazy" />
             </div>
           </div>
         </article>
 
-        <!-- 2. Seamless QGIS Round-Trip (v0.2) -->
+        <!-- 2. Camera Animation & Video Export (v1.0) -->
+        <article class="feature-card reverse">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="fVideoTag">运镜动画 · 视频导出</span>
+            <h3 data-i18n="fVideoTitle">内置运镜动画，一键渲染 1080p MP4 视频</h3>
+            <p data-i18n="fVideoDesc">
+              无需借助第三方录屏或后期软件，在右侧「运镜动画」面板即可配置自动相机/太阳动画轨迹，实时预览并直接输出流畅地形展示视频。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="fVideop1">内置 <strong>360° 环绕</strong> 等运镜预设，自由调节动画总时长</li>
+              <li data-i18n="fVideop2">支持 <code>24 / 30 / 60 fps</code> 多档帧率与实时预览回放</li>
+              <li data-i18n="fVideop3">一键导出 <code>1080p MP4</code>，轻松用于汇报演示与地理科普</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/1.0/Snipaste_2026-12-31_13-25-24.png">
+              <img src="./shotscreen/1.0/Snipaste_2026-12-31_13-25-24.png" alt="Terray 1.0 Camera Animation & MP4 Video Export" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Settings, Dual Themes & 16K Unlock (v1.0) -->
+        <article class="feature-card">
+          <div class="feature-text">
+            <span class="feature-tag" data-i18n="fSetTag">双主题 · 16K 性能解锁</span>
+            <h3 data-i18n="fSetTitle">深浅双主题、中英切换与 GPU 性能检测</h3>
+            <p data-i18n="fSetDesc">
+              内置简洁清晰的「设置与帮助」面板，支持中英双语、深色暗调 / 浅色明亮外观、多档界面缩放以及场景画册平滑切换动画。
+            </p>
+            <ul class="feature-points">
+              <li data-i18n="fSetp1">支持 <strong>简体中文 / English</strong> 与 <strong>深色暗调 / 浅色明亮</strong> 实时切换</li>
+              <li data-i18n="fSetp2">默认 4K 安全上限，内置 GPU 性能检测一键安全解锁 <strong>8K / 16K 性能模式</strong></li>
+              <li data-i18n="fSetp3">支持 <code>90%–140%</code> 界面缩放与一键打开运行日志目录</li>
+            </ul>
+          </div>
+          <div class="feature-media">
+            <div class="shot-frame" data-zoom="./shotscreen/1.0/Snipaste_2026-12-31_13-26-14.png">
+              <img src="./shotscreen/1.0/Snipaste_2026-12-31_13-26-14.png" alt="Terray 1.0 Settings & 16K Performance Benchmark" loading="lazy" />
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Seamless QGIS Round-Trip -->
         <article class="feature-card reverse">
           <div class="feature-text">
             <span class="feature-tag" data-i18n="f2Tag">GIS 坐标闭环</span>
@@ -111,7 +153,7 @@
           </div>
         </article>
 
-        <!-- 3. 4.85GB BigTIFF ROI Pre-Crop -->
+        <!-- 5. 4.85GB BigTIFF ROI Pre-Crop -->
         <article class="feature-card">
           <div class="feature-text">
             <span class="feature-tag" data-i18n="f3Tag">超大 DEM 流式加载</span>
@@ -132,7 +174,7 @@
           </div>
         </article>
 
-        <!-- 4. Top-Down Ortho & Layout Frame (v0.2) -->
+        <!-- 6. Top-Down Ortho & Layout Frame -->
         <article class="feature-card reverse">
           <div class="feature-text">
             <span class="feature-tag" data-i18n="f4Tag">布局构图 · 非线性曲线</span>
@@ -153,7 +195,7 @@
           </div>
         </article>
 
-        <!-- 5. 4 Surface Modes & Cinema Diorama -->
+        <!-- 7. 4 Surface Modes & Cinema Diorama -->
         <article class="feature-card">
           <div class="feature-text">
             <span class="feature-tag" data-i18n="f5Tag">实时路径追踪工作台</span>
@@ -229,12 +271,24 @@
         pill4: "GeoTIFF / OBJ / PLY",
         featHeading: "所见即所得，每一项能力都为 GIS 制图而生",
         featSub: "点击任意截图可放大查看细节",
-        f1Tag: "双栏实时导出",
-        f1Title: "纯正射 GIS 导出与 NoData 透明通道",
-        f1Desc: "双栏实时预览导出窗，集成常规视图、纯正射 GIS 与 3D 模型三大模式，不破坏主视口视角即可输出高精成图。",
-        f1p1: "支持 <code>GeoTIFF / PNG / JPEG</code>，按 DEM 原始比例无畸变输出，最高支持 <strong>16K</strong>",
-        f1p2: "一键开启 <strong>NoData 透明背景</strong>，自定义采样画质（SPP）",
-        f1p3: "同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出",
+        f1Tag: "全能渲染导出",
+        f1Title: "视口渲染、地理正射与 3D 模型一站式导出",
+        f1Desc: "全新双栏实时预览导出窗，集成视口渲染、地理正射与 3D 模型三大模式，不破坏主视口视角即可按需输出多通道高精成图。",
+        f1p1: "支持 <code>PNG / JPEG / TIFF</code>，可选 <strong>透明背景</strong>、<strong>地面投影</strong>、<strong>法向图</strong> 与 <strong>16-bit 深度图</strong>",
+        f1p2: "可视化采样画质条（<code>32–512 SPP</code>），最高支持 <strong>16K</strong> 超清输出",
+        f1p3: "同步支持 <code>OBJ / PLY</code> 3D 地形模型一键导出，直达右侧运镜视频入口",
+        fVideoTag: "运镜动画 · 视频导出",
+        fVideoTitle: "内置运镜动画，一键渲染 1080p MP4 视频",
+        fVideoDesc: "无需借助第三方录屏或后期软件，在右侧「运镜动画」面板即可配置自动相机/太阳动画轨迹，实时预览并直接输出流畅地形展示视频。",
+        fVideop1: "内置 <strong>360° 环绕</strong> 等运镜预设，自由调节动画总时长",
+        fVideop2: "支持 <code>24 / 30 / 60 fps</code> 多档帧率与实时预览回放",
+        fVideop3: "一键导出 <code>1080p MP4</code>，轻松用于汇报演示与地理科普",
+        fSetTag: "双主题 · 16K 性能解锁",
+        fSetTitle: "深浅双主题、中英切换与 GPU 性能检测",
+        fSetDesc: "内置简洁清晰的「设置与帮助」面板，支持中英双语、深色暗调 / 浅色明亮外观、多档界面缩放以及场景画册平滑切换动画。",
+        fSetp1: "支持 <strong>简体中文 / English</strong> 与 <strong>深色暗调 / 浅色明亮</strong> 实时切换",
+        fSetp2: "默认 4K 安全上限，内置 GPU 性能检测一键安全解锁 <strong>8K / 16K 性能模式</strong>",
+        fSetp3: "支持 <code>90%–140%</code> 界面缩放与一键打开运行日志目录",
         f2Tag: "GIS 坐标闭环",
         f2Title: "自带地理坐标系，无缝回拖 QGIS / ArcGIS",
         f2Desc: "输入输出全面打通地理参考，导出的纯正射地形渲染图可直接作为高质量山体阴影底图叠回 GIS 工程。",
@@ -285,12 +339,24 @@
         pill4: "GeoTIFF / OBJ / PLY",
         featHeading: "Purpose-built for modern GIS cartography",
         featSub: "Click any screenshot to inspect full-resolution detail",
-        f1Tag: "Dual-Pane Export",
-        f1Title: "True Ortho GIS Export & Transparent NoData",
-        f1Desc: "A dedicated dual-pane export modal with live preview across Standard, True Ortho GIS, and 3D Mesh modes — without disturbing your main viewport camera.",
-        f1p1: "Export <code>GeoTIFF / PNG / JPEG</code> matching exact native DEM aspect ratio, up to <strong>16K</strong>",
-        f1p2: "One-click <strong>transparent NoData alpha</strong> and configurable SPP quality",
-        f1p3: "Also exports <code>OBJ / PLY</code> 3D terrain meshes in one click",
+        f1Tag: "Multi-Mode Export",
+        f1Title: "Viewport, True Ortho GIS & 3D Mesh Export in One Place",
+        f1Desc: "A refined dual-pane export modal with live preview across Viewport Render, True Ortho GIS, and 3D Mesh modes — export multi-pass renders without disturbing your main camera.",
+        f1p1: "Export <code>PNG / JPEG / TIFF</code> with optional <strong>transparent background</strong>, <strong>ground shadow</strong>, <strong>normal map</strong> & <strong>16-bit depth map</strong>",
+        f1p2: "Visual SPP quality bar (<code>32–512 SPP</code>) with up to <strong>16K</strong> resolution",
+        f1p3: "One-click <code>OBJ / PLY</code> 3D terrain mesh export plus quick jump to video animation",
+        fVideoTag: "Camera Animation & Video",
+        fVideoTitle: "Built-In Camera Animation & 1080p MP4 Video Export",
+        fVideoDesc: "No screen recorder or external editing needed. Configure automated camera or sun trajectories in the Camera Animation panel, preview live, and export smooth terrain videos.",
+        fVideop1: "Built-in presets including <strong>360° Orbit</strong> with customizable duration",
+        fVideop2: "Choose <code>24 / 30 / 60 fps</code> frame rates with instant live preview",
+        fVideop3: "One-click <code>1080p MP4</code> export ready for presentations and storytelling",
+        fSetTag: "Dual Themes · 16K Unlock",
+        fSetTitle: "Light/Dark Themes, Bilingual UI & GPU Benchmark",
+        fSetDesc: "A clean Settings & Help dialog with instant Chinese/English switching, Light & Dark appearance, UI scaling, and smooth scene gallery transitions.",
+        fSetp1: "Switch <strong>Chinese / English</strong> and <strong>Dark / Light</strong> themes on the fly",
+        fSetp2: "Safe 4K default with built-in GPU benchmark to safely unlock <strong>8K / 16K Performance Mode</strong>",
+        fSetp3: "<code>90%–140%</code> UI scaling and one-click runtime log directory access",
         f2Tag: "Full GIS Round-Trip",
         f2Title: "Embedded CRS — Drop Straight Back into QGIS / ArcGIS",
         f2Desc: "Complete georeferencing from input to output so your path-traced terrain renders drop seamlessly onto existing GIS projects.",
