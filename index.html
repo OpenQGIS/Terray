@@ -443,6 +443,26 @@
       if (e.key === "Escape") closeLightbox();
     });
 
+    // Auto-highlight and prioritize download button by OS
+    (function detectOSDownload() {
+      const platform = (
+        (navigator.userAgentData && navigator.userAgentData.platform) ||
+        navigator.platform ||
+        navigator.userAgent ||
+        ""
+      ).toLowerCase();
+      if (platform.includes("win")) {
+        const dlMac = document.getElementById("dl-mac");
+        const dlWin = document.getElementById("dl-win");
+        if (dlMac && dlWin) {
+          dlMac.classList.remove("primary");
+          dlWin.classList.add("primary");
+          const row = dlWin.parentElement;
+          if (row) row.insertBefore(dlWin, dlMac);
+        }
+      }
+    })();
+
     applyLang();
   </script>
 </body>
