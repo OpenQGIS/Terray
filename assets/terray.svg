@@ -1,51 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="512" height="512">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#222329" />
-      <stop offset="100%" stop-color="#141418" />
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="512" height="512" rx="112" ry="112" />
+    </clipPath>
+    <linearGradient id="sunGrad" x1="62.79" y1="67.93" x2="147.64" y2="152.79" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.456" />
     </linearGradient>
-    <linearGradient id="peakLit" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f6f7f9" />
-      <stop offset="55%" stop-color="#7c9683" />
-      <stop offset="100%" stop-color="#2c4a3d" />
+    <linearGradient id="skyGrad" x1="154.99" y1="380.02" x2="621.69" y2="-100.13" gradientUnits="userSpaceOnUse" gradientTransform="translate(-512)">
+      <stop offset="0" stop-color="#bb1b14" />
+      <stop offset="1" stop-color="#ff9d96" />
     </linearGradient>
-    <linearGradient id="peakShadow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#4e6358" />
-      <stop offset="100%" stop-color="#1e2a26" />
+    <linearGradient id="mtnBase" x1="124.26" y1="469.72" x2="512" y2="256" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1,0,0,1,512,0)">
+      <stop offset="0" stop-color="#7c7c7c" />
+      <stop offset="1" stop-color="#ffffff" />
     </linearGradient>
-    <linearGradient id="baseLeft" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#2f323b" />
-      <stop offset="100%" stop-color="#23252c" />
+    <linearGradient id="mtnRight" x1="18.33" y1="352.46" x2="98.10" y2="287.36" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1,0,0,1,512,0)">
+      <stop offset="0" stop-color="#a6a6a6" />
+      <stop offset="1" stop-color="#d0d0d0" />
     </linearGradient>
-    <linearGradient id="baseRight" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1c1e24" />
-      <stop offset="100%" stop-color="#15161b" />
+    <linearGradient id="mtnShadow" x1="0.03" y1="476.38" x2="312.86" y2="286.16" gradientUnits="userSpaceOnUse" gradientTransform="matrix(-1,0,0,1,512,0)">
+      <stop offset="0" stop-color="#a9a9a9" />
+      <stop offset="1" stop-color="#f1f1f1" />
     </linearGradient>
   </defs>
-
-  <!-- Rounded App Tile -->
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#bg)" stroke="#353640" stroke-width="6" />
-
-  <!-- Sun Accent -->
-  <circle cx="372" cy="132" r="28" fill="#e5a93c" opacity="0.95" />
-
-  <!-- Isometric Base Skirt -->
-  <polygon points="88,316 256,396 256,428 88,348" fill="url(#baseLeft)" />
-  <polygon points="424,316 256,396 256,428 424,348" fill="url(#baseRight)" />
-
-  <!-- Terrain Relief Massif -->
-  <polygon points="88,316 176,204 232,248 292,152 424,316 256,396" fill="url(#peakLit)" />
-  <!-- Shadow Ridge Facets -->
-  <polygon points="292,152 332,262 424,316 256,396 232,248" fill="url(#peakShadow)" opacity="0.72" />
-  <polygon points="176,204 202,284 256,396 88,316" fill="#243a31" opacity="0.45" />
-
-  <!-- Crisp Ridge Highlight -->
-  <polyline
-    points="88,316 176,204 232,248 292,152 424,316"
-    fill="none"
-    stroke="#ffffff"
-    stroke-opacity="0.32"
-    stroke-width="3"
-    stroke-linejoin="round"
-  />
+  <g clip-path="url(#rounded)">
+    <rect width="512" height="512" x="-512" y="0" transform="scale(-1,1)" fill="url(#skyGrad)" />
+    <path
+      fill="none"
+      stroke="#ffffff"
+      stroke-width="50"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      d="m 511.97394,347.64694 -1e-5,164.32705 H 0.02605319 V 384.41537 c 0,0 58.17095981,-92.20391 63.26956981,-85.41589 5.09862,6.78802 32.44575,39.0311 40.788937,32.80875 8.34319,-6.22233 138.12617,-180.44814 147.85989,-178.75114 9.73373,1.69701 98.26426,143.11405 112.6331,143.67972 14.36882,0.56566 45.42404,-48.08179 57.93883,-44.68778 12.51478,3.394 89.45756,95.59791 89.45756,95.59791 z"
+    />
+    <circle cx="105.21806" cy="110.36102" r="60" fill="url(#sunGrad)" />
+    <path
+      fill="url(#mtnBase)"
+      fill-rule="evenodd"
+      d="m 511.97394,347.64694 -1e-5,164.32705 H 0.02605319 V 384.41537 c 0,0 58.17095981,-92.20391 63.26956981,-85.41589 5.09862,6.78802 32.44575,39.0311 40.788937,32.80875 8.34319,-6.22233 138.12617,-180.44814 147.85989,-178.75114 9.73373,1.69701 98.26426,143.11405 112.6331,143.67972 14.36882,0.56566 45.42404,-48.08179 57.93883,-44.68778 12.51478,3.394 89.45756,95.59791 89.45756,95.59791 z"
+    />
+    <path
+      fill="url(#mtnRight)"
+      fill-rule="evenodd"
+      d="m 493.66526,352.45511 c 3.4813,-8.08067 -60.25638,-70.14284 -69.75835,-64.76899 -9.50197,5.37385 -12.9783,48.93029 -7.18442,42.99078 5.79389,-5.93952 15.52761,-14.1417 25.49309,-7.35369 7.24017,13.0139 47.96838,37.2126 51.44968,29.1319 z"
+    />
+    <path
+      fill="url(#mtnShadow)"
+      fill-rule="evenodd"
+      d="m 511.97393,476.37507 v 35.59892 H 322.53355 c 0,0 -11.79905,-9.99969 -25.56462,-17.59946 -13.76556,-7.59978 -25.23687,-9.59971 -27.85887,-19.19942 -2.62202,-9.59971 -6.22728,-31.59904 -13.11007,-43.59866 -6.88278,-11.99964 -15.40432,-23.59928 -14.74882,-31.19905 0.6555,-7.59978 57.68427,15.59952 60.96178,7.19977 3.27752,-8.39974 -21.95935,-20.79936 -33.10289,-31.99902 -11.14356,-11.19965 -22.94262,-19.1994 -35.06942,-20.79936 -12.12681,-1.59995 -19.99285,0.79998 -19.99285,-5.59983 0,-6.39981 38.12806,-16.52222 41.9522,-27.26992 3.82415,-10.7477 -28.85335,-42.99078 -37.4283,-54.0213 -8.57495,-11.03053 -22.01676,-20.36407 -19.00393,-28.28342 3.01281,-7.91935 47.74158,25.45508 51.21792,17.81856 3.47633,-7.63653 -9.03846,-65.05185 -6.7209,-68.44585 2.31755,-3.39401 55.85303,54.86981 59.0976,72.68836 3.24458,17.81854 20.62623,36.76842 37.08085,47.51612 16.45463,10.7477 91.07985,49.7788 99.6548,68.16301 8.57494,18.38422 2.31755,30.82892 8.34319,41.29378 6.02564,10.46485 63.73271,57.73677 63.73271,57.73677 z"
+    />
+    <path
+      fill="#ffffff"
+      fill-rule="evenodd"
+      d="m 231.43411,498.82175 c -0.23176,4.1011 -45.53992,-2.12125 -65.47088,-2.40408 -19.93095,-0.28284 -49.13213,3.95968 -52.84021,-4.80819 -3.70809,-8.76785 0.92702,-23.47523 2.78106,-33.09157 1.85404,-9.61637 8.57495,-14.14171 -2.78106,-18.9499 -11.35602,-4.80817 -54.462507,-11.31336 -56.780057,-18.94988 -2.31755,-7.63652 47.046327,-37.89976 49.595637,-46.95046 2.54931,-9.05067 -28.969407,-25.17222 -33.836277,-31.11174 -4.86686,-5.93952 13.44181,-7.07085 24.10256,2.26267 10.660737,9.33353 25.261327,29.98041 37.776107,37.3341 12.51479,7.35368 27.34713,20.64688 27.11538,37.89976 -0.23175,17.25288 -2.31755,38.46545 5.09861,48.64746 7.41618,10.18203 21.55325,13.2932 31.05522,14.42454 9.50196,1.13134 34.41567,11.59621 34.18391,15.69729 z"
+    />
+  </g>
 </svg>
